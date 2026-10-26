@@ -5,6 +5,11 @@ from sklearn.preprocessing import StandardScaler, LabelEncoder, OneHotEncoder
 import pickle
 import pandas as pd
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 # Load the trained model
 model = tf.keras.models.load_model('model.h5')
 # Load the scaler
